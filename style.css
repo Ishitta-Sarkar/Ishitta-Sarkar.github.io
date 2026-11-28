@@ -84,3 +84,9 @@ h2 + h3, .note + h3 { margin-top: 0.8rem; }
   .site-header, .skip { display: none; }
   a { color: inherit; }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+.entries dt + dt { margin-top: 0.2rem; }
+.project .plain { margin-top: 0.3rem; }
