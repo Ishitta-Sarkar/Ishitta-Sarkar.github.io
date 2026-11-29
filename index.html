@@ -144,10 +144,21 @@
       <p>Differential expression between triple-negative and other breast tumours in GEO GSE76275 (198 TNBC and 67 non-TNBC tumours), with an elastic-net classifier tested on 721 TCGA-BRCA tumours. The ranking transfers (external ROC AUC 0.942), while the fixed probability cut-off does not; internal scores in GSE76275 are reported as batch-confounded rather than as performance.</p>
       <p class="project-links"><a href="https://github.com/Ishitta-Sarkar/ai-biomarker-discovery">Code and results</a></p>
     </article>
+    <p>The three studies below are one structural-bioinformatics thread on cyclooxygenase: a known inhibitor is redocked, docking scores are tested for whether they can discriminate the two isoforms, and the docked pose is then examined under molecular dynamics.</p>
     <article class="project">
       <h3><a href="https://github.com/Ishitta-Sarkar/cox2-celecoxib-redocking">COX-2 celecoxib redocking</a></h3>
-      <p>Redocking of celecoxib into human COX-2 (PDB 3LN1) with AutoDock Vina reproduced the crystallographic binding mode to 0.509 Å heavy-atom RMSD. A six-ligand panel docked against both COX-1 (PDB 1EQG) and COX-2 separates the COX-2-selective coxibs from non-selective NSAIDs, while the finer experimental ordering is not reproduced.</p>
+      <p>Redocking of celecoxib into murine COX-2 (PDB 3LN1) with AutoDock Vina reproduced the crystallographic binding mode to 0.509 Å heavy-atom RMSD. A six-ligand panel docked against both COX-1 (PDB 1EQG) and COX-2 separates the COX-2-selective coxibs from non-selective NSAIDs, while the finer experimental ordering is not reproduced.</p>
       <p class="project-links"><a href="https://github.com/Ishitta-Sarkar/cox2-celecoxib-redocking">Code and results</a></p>
+    </article>
+    <article class="project">
+      <h3><a href="https://github.com/Ishitta-Sarkar/cox-selectivity-crossdocking">COX-1 versus COX-2 selectivity cross-docking</a></h3>
+      <p>Nine NSAIDs were docked with AutoDock Vina into 14 crystal structures (five ovine COX-1 and nine COX-2, murine and human), giving 126 receptor–ligand pairs. Redocking controls recovered the crystal pose to within 2 Å in 11 of 14 structures (median RMSD 1.22 Å). Mean ΔVina favoured COX-2 for celecoxib (−2.94 kcal/mol), rofecoxib (−1.08) and indomethacin (−0.81). Against the COX-2/COX-1 selectivity ratios of Warner et al. (1999) the rank correlation is Spearman ρ = +0.23 (p = 0.55, n = 9), which is not distinguishable from no agreement. Receptor choice is a larger effect than the ligand: celecoxib scores range from −5.3 to −10.7 kcal/mol across the five COX-1 structures. Docking scores alone do not reproduce experimental selectivity.</p>
+      <p class="project-links"><a href="https://github.com/Ishitta-Sarkar/cox-selectivity-crossdocking">Code and results</a></p>
+    </article>
+    <article class="project">
+      <h3><a href="https://github.com/Ishitta-Sarkar/gromacs-cox2-md">Molecular dynamics of the COX-2 / celecoxib complex</a></h3>
+      <p>All-atom simulation in GROMACS 2026.3 of murine COX-2 (PDB 3LN1, chain A) bound to the redocked celecoxib pose. The protein was treated with AMBER99SB-ILDN and TIP3P water; the ligand used GAFF2 with AM1-BCC charges. The system has 68,765 atoms and 19,914 waters, and was taken through minimisation, 100 ps NVT, 200 ps NPT and 0.3 ns of unrestrained production at a 2 fs time step. Backbone RMSD averaged 1.00 Å, ligand RMSD to the crystal pose averaged 0.86 Å, and the radius of gyration was 24.37 ± 0.09 Å. The complex averaged 1.90 hydrogen bonds per frame, with the Arg499–sulfonamide contact present in 67.7% of frames, and 17 of 20 crystal contact-shell residues remained in contact in at least half of the frames. The 0.3 ns run is short and not converged: it shows pose stability on that timescale, not conformational sampling. The scripts are written to run longer on a GPU.</p>
+      <p class="project-links"><a href="https://github.com/Ishitta-Sarkar/gromacs-cox2-md">Code and results</a></p>
     </article>
     <article class="project">
       <h3><a href="https://github.com/Ishitta-Sarkar/computational-drug-discovery-platform">Drug-likeness screening</a></h3>
