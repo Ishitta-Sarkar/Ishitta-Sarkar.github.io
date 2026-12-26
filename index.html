@@ -135,6 +135,11 @@
   <section id="projects" aria-labelledby="projects-h">
     <h2 id="projects-h">Projects</h2>
     <article class="project">
+      <h3><a href="https://github.com/Ishitta-Sarkar/scrna-pseudobulk-de-benchmark">Single-cell RNA-seq pseudobulk DE benchmark</a></h3>
+      <p>Reproducible benchmark comparing cell-level differential expression tests against donor-level pseudobulk methods (edgeR and DESeq2) on the eight-donor Kang et al. (2018) human PBMC dataset (GEO GSE96583, 24,673 QC-filtered singlets across four cell types). Across all 35 balanced 4-versus-4 unstimulated donor splits, cell-level tests called false positives at FDR &lt; 0.05 in every split and cell type (median 283 genes in CD14+ monocytes for Wilcoxon), whereas pseudobulk methods had a median of 0. Under IFN-β stimulation, every method recovered all 12 canonical interferon-stimulated genes, with paired donor designs calling more genes than unpaired designs. Cell-level false positives scaled from a median of 1 gene at 25 cells per donor to 283 with all cells, while pseudobulk stayed low (with the 25-cell edgeR exception of median 3 documented in the README).</p>
+      <p class="project-links"><a href="https://github.com/Ishitta-Sarkar/scrna-pseudobulk-de-benchmark">Code and results</a></p>
+    </article>
+    <article class="project">
       <h3><a href="https://github.com/Ishitta-Sarkar/sanjivani-evidence-graph">SANJIVANI evidence graph</a></h3>
       <p>Evidence-tagged biomedical knowledge graph for multi-hop path and drug-repurposing exploration. Entity search, multi-hop path exploration, heuristic confidence scoring, evidence filters and report export, built with Python, NetworkX, PyVis and Streamlit. A research prototype on a demonstration-scale dataset.</p>
       <p class="project-links"><a href="https://sanjivani-evidence-graph.streamlit.app/">Live demo</a> <a href="https://github.com/Ishitta-Sarkar/sanjivani-evidence-graph">Code</a></p>
@@ -200,7 +205,7 @@
     <h2 id="skills-h">Skills</h2>
     <dl class="entries">
       <dt>Programming and data analysis</dt>
-      <dd>Python, pandas, NumPy, scikit-learn, Matplotlib, Jupyter, pytest</dd>
+      <dd>Python, R, pandas, NumPy, scikit-learn, Matplotlib, Jupyter, pytest</dd>
       <dt>Bioinformatics</dt>
       <dd>Differential expression and GEO/TCGA data handling; biological networks (NetworkX, PyVis); molecular docking (AutoDock Vina); molecular dynamics (GROMACS); cheminformatics (RDKit); structure visualisation (PyMOL)</dd>
       <dt>Research software</dt>
