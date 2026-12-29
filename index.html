@@ -107,7 +107,7 @@
 
   <section id="publications" aria-labelledby="publications-h">
     <h2 id="publications-h">Publications</h2>
-    <p class="note">Full record on <a href="https://orcid.org/0009-0008-1028-6010">ORCID</a>. Two first-author manuscripts are currently under peer review.</p>
+    <p class="note">Full record on <a href="https://orcid.org/0009-0008-1028-6010">ORCID</a>. Seven first-author manuscripts are currently submitted to journals.</p>
     <h3>Journal articles</h3>
     <ol class="pubs">
       <li><span class="authors"><strong>Sarkar, I.</strong>, Abraham, S. A., Kumar, M., Ramdinmawii, Gopukumar, S. T., &amp; Sambhav, K.</span> (2026). Evaluating the renoprotective effects of pharmacological interventions in diabetic kidney disease: a comparative study. <em>Kidneys</em>, 15(1), 292–299. <a href="https://doi.org/10.65327/kidneys.v15i1.622">doi:10.65327/kidneys.v15i1.622</a></li>
@@ -134,6 +134,11 @@
 
   <section id="projects" aria-labelledby="projects-h">
     <h2 id="projects-h">Projects</h2>
+    <article class="project">
+      <h3><a href="https://github.com/Ishitta-Sarkar/scrna-batch-integration-benchmark">Cross-platform scRNA-seq batch integration benchmark</a></h3>
+      <p>Comparison of five ways of integrating single-cell RNA-seq data from different sequencing platforms (PCA, linear regression, ComBat, an MNN-style correction and Harmony) on the human pancreas benchmark from Luecken et al. 2022 (16,382 cells, 9 batches, 6 platforms). Harmony scored best on scIB-inspired integration metrics (0.716 versus 0.521 for uncorrected PCA), but this did not carry over to downstream tasks. When each platform was held out in turn, logistic regression on uncorrected genes reached a mean macro-F1 of 0.938 and kNN on Harmony 0.860, although no paired difference across the six folds was statistically significant. In eight experiments where one cell type was missing from the reference, Harmony mixed those unseen cells into reference populations more than ComBat did relative to a matched control (ratio 0.318 versus 0.161). Logistic regression on uncorrected genes detected unseen cells best (AUROC 0.972).</p>
+      <p class="project-links"><a href="https://github.com/Ishitta-Sarkar/scrna-batch-integration-benchmark">Code and results</a></p>
+    </article>
     <article class="project">
       <h3><a href="https://github.com/Ishitta-Sarkar/scrna-pseudobulk-de-benchmark">Single-cell RNA-seq pseudobulk DE benchmark</a></h3>
       <p>Reproducible benchmark comparing cell-level differential expression tests against donor-level pseudobulk methods (edgeR and DESeq2) on the eight-donor Kang et al. (2018) human PBMC dataset (GEO GSE96583, 24,673 QC-filtered singlets across four cell types). Across all 35 balanced 4-versus-4 unstimulated donor splits, cell-level tests called false positives at FDR &lt; 0.05 in every split and cell type (median 283 genes in CD14+ monocytes for Wilcoxon), whereas pseudobulk methods had a median of 0. Under IFN-β stimulation, every method recovered all 12 canonical interferon-stimulated genes, with paired donor designs calling more genes than unpaired designs. Cell-level false positives scaled from a median of 1 gene at 25 cells per donor to 283 with all cells, while pseudobulk stayed low (with the 25-cell edgeR exception of median 3 documented in the README).</p>
